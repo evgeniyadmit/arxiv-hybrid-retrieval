@@ -121,9 +121,19 @@ flowchart TD
 
 ### Результаты экспериментов
 
-![Сравнение качества поиска](mrr_comparison.png)
+### Retrieval Quality
 
-[Метрики качества (CSV)](metrics.csv) · [Статистика задержек (CSV)](latency.csv)
+![MRR@5 Comparison](mrr_comparison.png)
+
+### Performance Profiling
+
+![Latency Profile](latency_profile.png)
+
+### Benchmark Data
+
+- [Retrieval metrics](metrics.csv)
+- [Latency statistics](latency.csv)
+
 Эксперименты проведены в Google Colab на NVIDIA L4 (24 ГБ). 
 
 | Method | MRR@5 |

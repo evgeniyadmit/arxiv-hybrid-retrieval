@@ -1,0 +1,2 @@
+EN: Hybrid scientific paper retrieval with BM25, BGE, FAISS, RRF and Cross-Encoder reranking. MRR@5: 0.94015 on 1,000 queries.
+RU: Гибридный поиск научных статей с BM25, BGE, FAISS, RRF и Cross-Encoder. MRR@5: 0,94015 на 1000 запросах.

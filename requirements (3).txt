@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu
+bm25s
+ijson
+numpy
+pandas
+torch
+matplotlib
+tqdm
+notebook

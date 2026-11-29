@@ -119,22 +119,6 @@ flowchart TD
 - **Cross-Encoder:** `BAAI/bge-reranker-base`, оценка пар запрос–документ, batch size 16.
 - **Оценка:** MRR@5, полнота кандидатов, анализ ошибок и профилирование с синхронизацией GPU.
 
-### Результаты экспериментов
-
-### Retrieval Quality
-
-![MRR@5 Comparison](mrr_comparison.png)
-
-### Performance Profiling
-
-![Latency Profile](latency_profile.png)
-
-### Benchmark Data
-
-- [Retrieval metrics](metrics.csv)
-- [Latency statistics](latency.csv)
-
-Эксперименты проведены в Google Colab на NVIDIA L4 (24 ГБ). 
 
 | Method | MRR@5 |
 |---|---:|
@@ -177,6 +161,21 @@ jupyter notebook retrieval.ipynb
 ```
 
 В Colab выберите GPU, загрузите ноутбук и файл зависимостей, установите библиотеки и разместите разрешённый архив по указанному пути относительно рабочей директории. Выполните ячейки последовательно. Веса моделей загружаются при первом запуске. На CPU выполнение медленнее. Версии зависимостей исходного эксперимента не зафиксированы, поэтому точная воспроизводимость не гарантируется.
+
+## Experimental Results / Результаты экспериментов
+<h3 align="center">Retrieval Quality</h3>
+
+<p align="center">
+  <img src="mrr_comparison.png" width="85%" alt="MRR@5 Comparison">
+</p>
+
+<h3 align="center">Performance Profiling</h3>
+
+<p align="center">
+  <img src="latency_profile.png" width="85%" alt="Latency Profile">
+</p>
+
+
 
 ### Данные и ограничения публикации
 Исходный учебный датасет, результаты по отдельным запросам, эмбеддинги и выводы ячеек не включены. Права на распространение данных не проверены. Используйте только данные, к которым у вас есть разрешённый доступ. Приведённые агрегированные метрики относятся к исходному эксперименту и не гарантируются на другом корпусе. Репозиторий не предоставляет прав на сторонние данные и веса моделей. Лицензия на код пока не выбрана.

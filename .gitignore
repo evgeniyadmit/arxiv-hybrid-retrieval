@@ -1,0 +1,47 @@
+# Private datasets
+data/
+datasets/
+*.zip
+arxiv-metadata*.json
+test_sample.csv
+retrieval_results.csv
+
+# Embeddings and vector indexes
+*.faiss
+*.index
+*.npy
+*.npz
+
+# Model weights and checkpoints
+models/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache/
+.huggingface/
+
+# IDE
+.idea/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

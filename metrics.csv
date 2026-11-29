@@ -1,0 +1,5 @@
+method,mrr_at_5
+BM25,0.880817
+Dense,0.916017
+Hybrid,0.923067
+Hybrid + Rerank,0.94015
